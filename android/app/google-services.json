@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152338194252",
+    "project_id": "hydropulse-1633c",
+    "storage_bucket": "hydropulse-1633c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152338194252:android:8cb7dd0d8f760de4d7f9e9",
+        "android_client_info": {
+          "package_name": "com.hydropulse.hydropulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDonwKe8dD0PbGZ8EJaoWbDXyo48qMR4IQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

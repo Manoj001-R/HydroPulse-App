@@ -1,0 +1,68 @@
+[
+    {
+        "id": "1",
+        "title": "Cardio Workout Mix",
+        "description": "High-energy tracks to power through your cardio sessions with consistent tempo and motivation",
+        "workoutType": "Cardio",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DX76Wlfdnj7AP",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iP-86de-oUA&list=PLw-VjHDlEOgvtnnnqWlTqByAtw3b0NHXu",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/cardio/pl.u-8aAVZADvNLjqJL",
+        "hydrationTip": "💧 Drink 250ml every 15 minutes during cardio workouts",
+        "imageUrl": ""
+    },
+    {
+        "id": "2",
+        "title": "HIIT Training Power",
+        "description": "Explosive beats for high-intensity interval training - matches your work/rest cycles perfectly",
+        "workoutType": "HIIT",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DX8NTLI2TtZa6",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2U0flnBSLvY&list=PLw-VjHDlEOguJsKKfhgPmH9xVLqJqXFgL",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/hiit-workout/pl.u-11zB11zB11zB",
+        "hydrationTip": "💧 Pre-load with 500ml before HIIT, then 250ml every 20 minutes",
+        "imageUrl": ""
+    },
+    {
+        "id": "3",
+        "title": "Yoga & Meditation Flow",
+        "description": "Calming, meditative sounds to enhance your yoga practice and deepen your mindfulness",
+        "workoutType": "Yoga",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DWZqd5JICZI0u",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lFcSrYw-ARY&list=PLui6Eyny-UzwxbWCWDbTzEwsZnnROBTIa",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/yoga-meditation/pl.f4d106fed2bd41149aaacabb233eb5eb",
+        "hydrationTip": "💧 Drink 500ml 2 hours before yoga, small sips during practice",
+        "imageUrl": ""
+    },
+    {
+        "id": "4",
+        "title": "Strength & Power Training",
+        "description": "Powerful, motivational tracks to fuel your strength and resistance training sessions",
+        "workoutType": "Strength",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DX70RN3TfWWJh",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jVXauWq9Hwg&list=PLw-VjHDlEOgsMp0dMmJHqmQzPWWqVPcfg",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/strength-training/pl.u-8aAVZADvNLjqJL",
+        "hydrationTip": "💧 Sip 100-150ml between sets to maintain performance",
+        "imageUrl": ""
+    },
+    {
+        "id": "5",
+        "title": "Cool Down & Recovery",
+        "description": "Relaxing melodies for post-workout stretching and recovery to lower your heart rate gradually",
+        "workoutType": "Recovery",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DWXe9gFZP0gtP",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eKFTSSKCzWA&list=PLui6Eyny-UzzFFfpiil94CUrWKVMaqmkm",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/cool-down/pl.u-55D6PP3WxNBjxN",
+        "hydrationTip": "💧 Drink 500ml within 30 minutes of finishing your workout",
+        "imageUrl": ""
+    },
+    {
+        "id": "6",
+        "title": "Running Motivation",
+        "description": "Consistent BPM tracks perfect for maintaining your running pace and endurance",
+        "workoutType": "Cardio",
+        "spotifyUrl": "https://open.spotify.com/playlist/37i9dQZF1DX4eRPd9frC1m",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Edwsf-8F3sI&list=PLw-VjHDlEOgvQPQwZM4nm7_34Ew3BdxTa",
+        "appleMusicUrl": "https://music.apple.com/us/playlist/running/pl.5ee8333dbe944d9f9151e97d92158a49",
+        "hydrationTip": "💧 For runs over 30 minutes, drink 250ml every 20 minutes",
+        "imageUrl": ""
+    }
+]
